@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tomcat-users xmlns="http://tomcat.apache.org/xml"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"
+              version="1.0">
+
+    <!-- Dedicated account for Jenkins remote deployment. -->
+    <role rolename="manager-script"/>
+    <user username="jenkins-deploy" password="REPLACE_WITH_A_STRONG_UNIQUE_SECRET" roles="manager-script"/>
+
+    <!-- Optional separate account for browser-based Tomcat Manager administration. -->
+    <role rolename="manager-gui"/>
+    <user username="tomcat-admin" password="REPLACE_WITH_A_DIFFERENT_STRONG_SECRET" roles="manager-gui"/>
+
+</tomcat-users>

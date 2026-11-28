@@ -1,0 +1,90 @@
+[
+  {
+    "path": "screenshots/01-git-package-installation.png",
+    "sha256": "a3c7892e7703bd35ebdb8fe1005ac6997902ed04abc6c951d551d631dfd316d2"
+  },
+  {
+    "path": "screenshots/02-maven-and-java-version.png",
+    "sha256": "68e3c66738cd729f1398be4081245f12d12c2630361b8443152279f4389b8b15"
+  },
+  {
+    "path": "screenshots/03-clone-cab-booking-repository.png",
+    "sha256": "094388fa3b722ebb141f43b6942205afa4efbeb3be616e2ce2c4add0676e5c49"
+  },
+  {
+    "path": "screenshots/04-maven-build-success.png",
+    "sha256": "b73a6b507ec3967d1bf78ad3947a97ca4e547415be13ff8e4a1abdc74fb44449"
+  },
+  {
+    "path": "screenshots/05-war-artifact-in-target.png",
+    "sha256": "ed476897c75ddf078213c14baf2091c8659536ef443ac7ce331e27c618659ad4"
+  },
+  {
+    "path": "screenshots/06-install-java-21.png",
+    "sha256": "ae4972e8c6b9ecc7020a22f9e4464d2d572ed7e38eadb4a1b45a96fc1701070d"
+  },
+  {
+    "path": "screenshots/07-add-jenkins-repository-and-install.png",
+    "sha256": "b350f5de8b2114e354bb73584b1e5e54c49cd5b856883bbdf701b9db5a2993d7"
+  },
+  {
+    "path": "screenshots/08-jenkins-service-active.png",
+    "sha256": "19f63eb104bc0c980996ee8fbb1bb6058bde741c6ad7954296491ce47da95a3e"
+  },
+  {
+    "path": "screenshots/09-jenkins-plugin-download-success.png",
+    "sha256": "694f9a2df6c352ac523f0639ae06e376b98724334633c434375e17ddb8560729"
+  },
+  {
+    "path": "screenshots/10-jenkins-maven-tool-configuration.png",
+    "sha256": "b96f275ea4a435af206c5f11bf6110359cedc9a9db1350c37e18ccd1ac439e66"
+  },
+  {
+    "path": "screenshots/11-jenkins-git-tool-configuration.png",
+    "sha256": "99d80af0f9887cf1a8f24e26c7e9c22243562d248a933fc79eec1837134ada2f"
+  },
+  {
+    "path": "screenshots/12-jenkins-source-code-management.png",
+    "sha256": "633ff51e77092de0411a5943249f7f41b0e52c524f4753f0ccb2a93e9973c5ba"
+  },
+  {
+    "path": "screenshots/13-jenkins-maven-build-and-tomcat-deploy.png",
+    "sha256": "5b806dd72cf83ac27d5bcd38308abe3330fc6c8332186e57325df7232c06cc1a"
+  },
+  {
+    "path": "screenshots/14-jenkins-credential-entry.png",
+    "sha256": "875a403cf2aa4b510c8822a9549e3b789aa8bb4944012067b477ea53ca602e62"
+  },
+  {
+    "path": "screenshots/15-tomcat-java-and-startup-command.png",
+    "sha256": "d7341ea38f7387aa7b450a8e3a08fe4cceb03644145e4a2b8e225bf770a2d5d1"
+  },
+  {
+    "path": "screenshots/16-tomcat-manager-context-config.png",
+    "sha256": "8f3221d7931e9f1ca0a5b586468b1935e441b402c7751010e0b0c56b1bb5022b"
+  },
+  {
+    "path": "screenshots/17-tomcat-users-roles-redacted.png",
+    "sha256": "bbd9962eb893e0e80f8c075eb50f6f6caaa294912dc215ac99ba74091a9bcda7"
+  },
+  {
+    "path": "screenshots/18-jenkins-build-4-success.png",
+    "sha256": "7d90962476d75955c416779ee7211c8c807889ba02f910c6cfc3ce7c2d93a258"
+  },
+  {
+    "path": "screenshots/19-tomcat-manager-webapp-running.png",
+    "sha256": "aa26801f6ae22e8abf87d0d2b790ab1caf72447b9c2428697cb12f74441c6d6a"
+  },
+  {
+    "path": "screenshots/20-taxi-grabber-web-app.png",
+    "sha256": "fb3f3964110a22cb62e34f3a3e0d87c6ae501742fe4f30bb3f446cf1e8c1a04c"
+  },
+  {
+    "path": "screenshots/troubleshooting/jenkins-initial-built-in-node-offline.png",
+    "sha256": "92fe9be7e75cbfa2976397edc7cc19998a0388f41db2e754ee3be62448222073"
+  },
+  {
+    "path": "screenshots/troubleshooting/jenkins-jdk-home-warning.png",
+    "sha256": "cecf6b302fdd9104d05e246985dbca4c904f4559e03c8c5e6c04ee7bf72b515d"
+  }
+]
